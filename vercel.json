@@ -1,4 +1,16 @@
 {
+    "redirects": [
+        {
+            "source": "/mrc-mall",
+            "destination": "https://mrclivings.com",
+            "permanent": false
+        },
+        {
+            "source": "/checkout",
+            "destination": "https://mrclivings.com",
+            "permanent": false
+        }
+    ],
     "rewrites": [
         {
             "source": "/(.*)",

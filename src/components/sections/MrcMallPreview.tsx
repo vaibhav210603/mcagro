@@ -1,11 +1,9 @@
 import { motion } from 'framer-motion';
 import { SectionWrapper } from '../ui/SectionWrapper';
 import { ArrowRight, ShoppingBag, Star } from 'lucide-react';
-import { useNavigate } from 'react-router-dom';
+import { MRC_LIVING_URL } from '../../config/links';
 
 export const MrcMallPreview = () => {
-    const navigate = useNavigate();
-
     return (
         <div className="bg-gradient-to-br from-gray-900 to-gray-800 py-24 relative overflow-hidden">
             {/* Background elements */}
@@ -32,18 +30,18 @@ From Our Soil to Your Life
                         </p>
 
                         <div className="flex flex-col sm:flex-row gap-4">
-                            <button
-                                onClick={() => navigate('/mrc-mall')}
+                            <a
+                                href={MRC_LIVING_URL}
                                 className="inline-flex items-center justify-center gap-2 bg-gradient-to-r from-amber-500 to-yellow-600 text-white px-8 py-4 rounded-full font-bold hover:shadow-lg hover:shadow-amber-500/25 transition-all transform hover:-translate-y-1"
                             >
                                 <ShoppingBag className="w-5 h-5" /> Start Shopping
-                            </button>
-                            <button
-                                onClick={() => navigate('/mrc-mall')}
+                            </a>
+                            <a
+                                href={`${MRC_LIVING_URL}/shop`}
                                 className="inline-flex items-center justify-center gap-2 bg-white/10 text-white px-8 py-4 rounded-full font-semibold hover:bg-white/20 transition-all backdrop-blur-sm"
                             >
                                 View Categories <ArrowRight className="w-5 h-5" />
-                            </button>
+                            </a>
                         </div>
                     </motion.div>
 

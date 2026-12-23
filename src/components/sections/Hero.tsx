@@ -3,6 +3,7 @@ import { useLoading } from '../../context/LoadingContext';
 import { motion, useScroll, useTransform } from 'framer-motion';
 import { useNavigate } from 'react-router-dom';
 import { Button } from '../ui/Button';
+import { MRC_LIVING_URL } from '../../config/links';
 
 export const Hero = () => {
     const navigate = useNavigate();
@@ -102,7 +103,7 @@ export const Hero = () => {
                     <Button
                         size="lg"
                         className="bg-gradient-to-r from-amber-400 to-yellow-600 text-white hover:from-amber-500 hover:to-yellow-700 border-none shadow-lg hover:shadow-amber-500/20 transition-all duration-300 transform hover:scale-105"
-                        onClick={() => navigate('/mrc-mall')}
+                        onClick={() => window.location.assign(MRC_LIVING_URL)}
                     >
                         <span className="mr-2">🛍️</span> Visit MRC Living
                     </Button>
